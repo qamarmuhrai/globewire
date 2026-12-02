@@ -75,6 +75,9 @@
       .story:nth-child(even) { padding-right: 0; border-left: 1px solid var(--rule); }
       .story-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 18px; color: var(--muted); font-size: .72rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
       .story-meta .category { color: var(--signal); }
+      .story-photo { margin: 0 0 22px; }
+      .story-photo img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--soft); }
+      .story-photo figcaption { margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .78rem; line-height: 1.55; }
       .story h3 { margin: 0; font-family: var(--serif); font-size: clamp(1.7rem, 3.5vw, 2.65rem); font-weight: 400; line-height: 1.08; letter-spacing: -.025em; }
       .story p { margin: 22px 0 0; color: var(--muted); font-size: .98rem; line-height: 1.7; }
       .story-source { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; margin-right: 16px; color: var(--ink); font-size: .78rem; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
@@ -116,7 +119,10 @@
 <meta property="og:title" content="GlobeWire — Latest World News in English">
 <meta property="og:description" content="Verified world news in clear English, updated five times daily, with original summaries and trusted source links.">
 <meta property="og:url" content="https://qamarmuhrai.github.io/globewire/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="assets/story-migrant-boat.jpg">
+<meta property="og:image:alt" content="A crowded migrant boat alongside a Spanish maritime rescue vessel on the Atlantic route to the Canary Islands">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/story-migrant-boat.jpg">
 <meta name="twitter:title" content="GlobeWire — Latest World News in English">
 <meta name="twitter:description" content="Verified world news in clear English, updated five times daily.">
 </head>
@@ -168,6 +174,10 @@
         </div>
         <div class="story-grid">
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-migrant-boat.jpg" width="1023" height="682" loading="lazy" decoding="async" alt="A crowded migrant boat tied alongside an orange Spanish Salvamento Marítimo rescue vessel at sea" />
+              <figcaption>A migrant boat packed with people is brought alongside a Spanish maritime rescue vessel on the Atlantic crossing to the Canary Islands. Photo: InfoMigrants</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Africa · Mauritania — Migration</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>At Least 224 Die as Senegal-to-Spain Migrant Boat Capsizes Off Mauritania</h3>
             <p>At least 224 people have died after an overcrowded boat carrying migrants from Senegal toward Spain capsized off the coast of Mauritania, a Senegalese official said on Tuesday. The vessel had left the fishing town of Bargny, near Dakar, with 395 people on board and went down near the northern port city of Nouadhibou. Babacar Seck, an official in the Bargny mayor&rsquo;s office, told the BBC that only 171 people survived. Bargny&rsquo;s mayor, Djibril Faye, said the town was organising help to bring survivors and victims&rsquo; bodies home, and families across the community have been plunged into mourning. The Atlantic crossing from West Africa to Spain&rsquo;s Canary Islands, a voyage of roughly 1,290 kilometres, remains one of the world&rsquo;s deadliest migration routes. UN refugee agency figures show more than 8,200 people reached the islands in the first 12 days of November alone, about three times the total for the whole of November last year, while more than 29,000 migrants, mostly from Senegal and Gambia, have arrived in the Canaries so far in 2026.</p>
@@ -176,6 +186,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-rubio-nato.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="US Secretary of State Marco Rubio gesturing beside NATO Secretary-General Mark Rutte in front of NATO and US flags" />
+              <figcaption>Secretary of State Marco Rubio with NATO Secretary-General Mark Rutte at NATO headquarters in Brussels. Photo: Daily Sabah</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Europe · NATO — Ukraine War</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Rubio Faces Tough Questions at NATO Over Ukraine and US Troops in Europe</h3>
             <p>US Secretary of State Marco Rubio was set to face difficult questions from allies in Brussels on Wednesday, as frustration grows over Washington&rsquo;s handling of the nearly five-year war in Ukraine and the possibility of a reduced American military presence in Europe. Rubio, who also serves as President Donald Trump&rsquo;s national security adviser, planned to press a familiar message at the NATO foreign ministers&rsquo; meeting: that Europe should carry more of the cost of its own defence and expand its defence industrial base, the State Department said. On Ukraine, diplomats note that Rubio&rsquo;s central role has been eclipsed by special envoy Steve Witkoff and Trump&rsquo;s son-in-law Jared Kushner, who gave closed-door testimony to Congress on Tuesday. European officials are also waiting for the results of a US review of its forces in Europe, launched in June. Rubio said Washington was not yet ready to publish it, though it could come soon. About 80,000 US troops are deployed in Europe, including roughly 35,000 in Germany, the largest American contingent on the continent.</p>
@@ -184,6 +198,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-eisenkot.jpg" width="800" height="451" loading="lazy" decoding="async" alt="Portrait of Gadi Eisenkot in a navy suit with an Israeli flag pin on his lapel" />
+              <figcaption>Gadi Eisenkot, the former army chief leading the Yashar party and the change bloc. Photo: Geopolitika</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Middle East · Israel — Coalition</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Eisenkot Says Change Bloc Is Ready to Form Israel&rsquo;s Next Government</h3>
             <p>Israeli opposition leader Gadi Eisenkot said on Tuesday that his Yashar party had completed coalition agreements with all the parties in his anti-Netanyahu camp, including a deal with former prime ministers Naftali Bennett and Yair Lapid, and that the bloc was ready to form Israel&rsquo;s 38th government. Eisenkot, a former army chief tasked by President Isaac Herzog with forming a government after the 27 October election, faces a 6 December deadline, with a possible two-week extension. Neither camp won a majority in the 120-member Knesset: Prime Minister Benjamin Netanyahu&rsquo;s bloc took 53 seats, while Eisenkot&rsquo;s bloc holds 48, including 21 for Yashar, so Eisenkot still needs further support to reach the 61-seat threshold. Talks have continued with the ultra-Orthodox United Torah Judaism party, and Bennett is reported to have linked his support to progress on a military draft framework for ultra-Orthodox Jews, a long-running point of friction. Netanyahu, now caretaker premier, had offered Eisenkot a rotating premiership in a unity government, an approach Eisenkot appeared to reject, arguing that voters had chosen change. Eisenkot said a new government would set up a state commission of inquiry, strengthen the armed forces and repair government ministries.</p>
@@ -192,6 +210,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-hun-manet.jpg" width="998" height="700" loading="lazy" decoding="async" alt="Cambodian Prime Minister Hun Manet seated at a conference table behind a Cambodia nameplate" />
+              <figcaption>Prime Minister Hun Manet, who has ordered officials to rescue Cambodians trafficked into fighting abroad. Photo: Asia Speech</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Asia-Pacific · Cambodia — Ukraine War</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Cambodia Vows to Rescue Citizens It Says Were Tricked Into Fighting in Ukraine</h3>
             <p>Cambodia&rsquo;s Prime Minister Hun Manet has ordered officials to intervene urgently to rescue citizens who were lured abroad by fraudulent job offers and, in some cases, forced to fight in Ukraine. In a message on 2 December, Hun Manet said he had tasked the foreign and interior ministries with helping victims of trafficking networks, and ordered tighter screening of Cambodians travelling to high-risk countries and closer checks on overseas recruitment firms. The move followed a viral video in which a man speaking Khmer said he and five other Cambodians had been promised work as security guards in Russia, on about $3,000 a month, but were instead made to sign a Russian-language military contract and sent for combat training in the Donetsk region. The European Union&rsquo;s delegation in Phnom Penh said last week that Russia had recruited more than 46,000 foreigners from over 150 countries, including more than 2,700 from Asia, through deceptive advertisements and coercion, with at least 5,100 killed. Russia&rsquo;s embassy in Cambodia rejected the claim as untrue and provocative, saying Moscow does not use deceptive schemes to recruit foreign citizens.</p>
@@ -200,6 +222,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-sharif-putin.jpg" width="940" height="580" loading="lazy" decoding="async" alt="Pakistan's Prime Minister Shehbaz Sharif and Russia's President Vladimir Putin seated facing each other across a small table with white flowers" />
+              <figcaption>Prime Minister Shehbaz Sharif in talks with President Vladimir Putin during the Moscow visit. Photo: Kremlin.ru</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Asia · Pakistan — Russia</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Pakistan and Russia Sign Sweeping Accords as Sharif Meets Putin in Moscow</h3>
             <p>Pakistan and Russia signed a broad package of agreements in Moscow on Tuesday during Prime Minister Shehbaz Sharif&rsquo;s four-day official visit, at the invitation of President Vladimir Putin. After talks at the Kremlin, attended also by Pakistan&rsquo;s army chief Field Marshal Syed Asim Munir and Deputy Prime Minister Ishaq Dar, the two sides exchanged documents covering higher education, science, technology and innovation, the peaceful exploration of outer space, culture, transport and transit, communications and information technology, tax administration, youth affairs, media, labour inspection, agricultural chemicals and nuclear and radiation safety. Both leaders put economic cooperation at the centre of the relationship, welcoming an economic cooperation programme running to 2030 and the work of the 11th session of their Inter-Governmental Commission. Sharif said he wanted to turn friendly ties into a practical partnership in agriculture, energy, steel and engineering, and invited Putin to attend the Shanghai Cooperation Organisation summit in Pakistan in 2027. Putin pointed to a Pakistan-Russia Business Forum bringing together around 250 enterprises, and noted that Russia had raised its scholarship quota for Pakistani students. In a joint statement the two countries condemned terrorism, pledged stronger counterterrorism cooperation, and called for practical steps to stop militant groups using Afghan territory against neighbours, while also urging that the Gaza ceasefire be upheld with unhindered humanitarian access.</p>
@@ -209,6 +235,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-trump-aliyev.jpg" width="670" height="420" loading="lazy" decoding="async" alt="US President Donald Trump and Azerbaijani President Ilham Aliyev seated in armchairs at the White House" />
+              <figcaption>President Donald Trump with Azerbaijani President Ilham Aliyev at the White House. Photo: Moderator.az</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Americas · United States — Azerbaijan</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Trump and Aliyev Sign Strategic Charter, Ending 34-Year US Curbs on Azerbaijan</h3>
             <p>US President Donald Trump hosted Azerbaijani President Ilham Aliyev at the White House on Tuesday to sign a Comprehensive Strategic Partnership Charter deepening defence, economic and political ties, and to permanently end long-standing restrictions on US assistance to Azerbaijan. The curbs stem from Section 907 of the 1992 FREEDOM Support Act, which barred most US government aid to Baku until Washington judged that Azerbaijan was ending aggression against Armenia and Nagorno-Karabakh; ending them removes the need for an annual waiver and allows long-term defence planning. The charter builds on a strategic partnership first agreed in Baku in February and is backed by further documents on artificial intelligence, critical minerals and civilian nuclear cooperation, to be signed by Secretary of State Marco Rubio and Energy Secretary Chris Wright. It also covers energy, including oil, gas and liquefied natural gas, agriculture, digital infrastructure, research and education, and sets up a Strategic Partnership Commission to coordinate the work. US officials pointed to commercial deals in progress worth close to $20 billion. Human rights groups, and the US State Department&rsquo;s own reporting, continue to criticise Azerbaijan&rsquo;s record on dissent and the jailing of critics, a tension that sits alongside the closer strategic embrace.</p>
@@ -217,6 +247,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-sarkozy.jpg" width="1140" height="790" loading="lazy" decoding="async" alt="Former French president Nicolas Sarkozy smiling outdoors in a dark suit" />
+              <figcaption>Nicolas Sarkozy, whose Paris office was searched in the Qatar World Cup investigation. Photo: Congo Press</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Europe · France — Investigation</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>French Investigators Search Sarkozy&rsquo;s Paris Office in Qatar World Cup Probe</h3>
             <p>Investigators from France&rsquo;s National Financial Prosecutor&rsquo;s Office have searched the Paris office of former president Nicolas Sarkozy as part of a long-running inquiry into how Qatar won the right to host the 2022 World Cup. The investigation, opened in 2019, centres on the December 2010 FIFA vote that chose Qatar over the United States, and in particular on a lunch at the &Eacute;lys&eacute;e Palace on 23 November 2010 attended by Sarkozy, then-UEFA president Michel Platini and Qatar&rsquo;s then-crown prince, Sheikh Tamim bin Hamad Al Thani, now the emir. Former FIFA secretary-general J&eacute;r&ocirc;me Valcke has said Platini changed his position after that meeting, though he stressed he was not accusing either man of corruption. Neither Sarkozy nor Platini faces charges in this case, and Qatar has always denied winning the tournament by improper means. The search was reported on 1 December, the same week a Paris appeals court confirmed Sarkozy&rsquo;s five-year prison sentence in a separate case over alleged efforts to secure Libyan financing for his 2007 presidential campaign, a conviction he continues to challenge.</p>
@@ -225,6 +259,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-michael-caine.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Studio portrait of actor Michael Caine in later life, wearing a dark blazer over a light blue shirt" />
+              <figcaption>Sir Michael Caine, whose career spanned more than six decades and close to 200 films. Photo: Eco del Cinema</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Europe · United Kingdom — Obituary</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Michael Caine, Cockney Star Who Conquered Hollywood, Dies at 93</h3>
             <p>Sir Michael Caine, one of Britain&rsquo;s most recognisable actors, has died peacefully at home in London at the age of 93, his family said on Tuesday. Born Maurice Joseph Micklewhite Jr. on 14 March 1933, the son of a fish-market porter and a charwoman, Caine rose from a working-class South London childhood to become a defining face of 1960s British cinema and, later, a fixture of Hollywood. Across a career of more than six decades and close to 200 films, he won two Academy Awards, for Hannah and Her Sisters and The Cider House Rules, and reached a new generation as Alfred in Christopher Nolan&rsquo;s Dark Knight trilogy, alongside roles in Alfie, The Italian Job and Sleuth. His family said he died as he would have wished, at home and surrounded by his wife Shakira, his children and his grandchildren. Tributes have emphasised both the unmistakable voice and Cockney accent he refused to soften, and the way his success helped break down Britain&rsquo;s rigid class barriers for actors who followed.</p>
@@ -233,6 +271,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-markets.jpg" width="2048" height="1365" loading="lazy" decoding="async" alt="Traders in a Seoul dealing room in front of a large board showing the Kospi index and the dollar-won exchange rate" />
+              <figcaption>A Seoul dealing room board shows the Kospi index, which jumped sharply in early trade. Photo: The Asahi Shimbun</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Global Affairs · Markets</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Asian Stocks Bounce as Dollar Climbs on Bets of a More Hawkish Fed</h3>
             <p>Asian share markets rose on Wednesday, following a firmer close on Wall Street, while the dollar strengthened alongside US Treasury yields as traders leaned toward a tougher Federal Reserve stance on interest rates. South Korea&rsquo;s Kospi jumped more than 3% in early trade and Taiwan&rsquo;s benchmark added 2.3%, recovering ground after a bruising November in which both fell by roughly 9% as enthusiasm for the artificial-intelligence trade cooled. Japan&rsquo;s Nikkei gained 2.25%, and MSCI&rsquo;s broad index of Asia-Pacific shares outside Japan advanced 1.1%. US futures pointed the other way, with Nasdaq futures down 0.4%. In currencies, the dollar held near a 21-month high after strong US data lifted expectations of further rate rises; markets put the chance of an outsized 50-basis-point increase later this month at about 12%, according to the CME FedWatch tool. The yen stayed on the weaker side of 160 per dollar, keeping traders alert for possible intervention by Tokyo. Brent crude edged up to $94.93 a barrel, US crude rose to $86.53, and spot gold slipped 0.7% to $3,580.06 an ounce.</p>
@@ -240,6 +282,10 @@
           </article>
 
           <article class="story">
+            <figure class="story-photo">
+              <img src="assets/story-mercosur.jpg" width="1500" height="999" loading="lazy" decoding="async" alt="Brazilian President Luiz Inácio Lula da Silva speaking at a Mercosur summit table with member states' flags in the foreground" />
+              <figcaption>President Luiz In&aacute;cio Lula da Silva addresses a Mercosur summit under Brazil&rsquo;s presidency of the bloc. Photo: The Japan Times</figcaption>
+            </figure>
             <div class="story-meta"><span class="category">Latest · Americas · Brazil — Trade</span><time datetime="2026-12-02">2 December 2026</time></div>
             <h3>Brazil Eyes Solo Trade Deal With Canada, Straining Mercosur Unity</h3>
             <p>Brazil and Canada are preparing to pursue a bilateral trade deal outside the Mercosur bloc, according to three people involved in the plans who spoke to Reuters, in a move that could become the South American group&rsquo;s most serious crisis in its 35-year history. The shift follows separate applications by Uruguay and Argentina to join the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, a 12-member pact that includes Canada, and comes after Mercosur concluded a long-negotiated deal with the European Union and opened talks with partners including Japan and the United Arab Emirates. Brazilian officials argue that if fellow members are free to seek their own arrangements, Brazil should be too. The dispute is expected to come to a head at the Mercosur summit on 3&ndash;4 December in Montevideo, Uruguay, where President Luiz In&aacute;cio Lula da Silva is expected to press other leaders on their commitment to the bloc&rsquo;s future. At stake is whether Mercosur continues to negotiate as a single bloc, the principle on which it was founded, or fragments into a looser set of national trade strategies.</p>

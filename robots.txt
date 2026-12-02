@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qamarmuhrai.github.io/globewire/sitemap.xml
